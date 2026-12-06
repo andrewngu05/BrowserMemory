@@ -8,8 +8,8 @@ body{
     margin: 16px;
     font-size: 18px;
     line-height: 1.5;
-    color: #3b2314;
-    background-color: #fdf0dc;
+    color: #000000;
+    background-color: #ffffff;
 }
 
 main{
@@ -18,7 +18,7 @@ main{
 }
 
 h1{
-    color: #5c2e0e;
+    color: #000000;
 }
 
 .field{
@@ -40,7 +40,7 @@ button{
     font-size: 18px;
     padding: 10px 20px;
     color: #ffffff;
-    background-color: #b34700;
+    background-color: #0000ff;
     border: none;
     cursor: pointer;
 }
