@@ -11,7 +11,7 @@ const message = document.getElementById("message");
 
 //The save button will store what ever the user types in the browser so when a page refreshes the text is saved
 function saveCreature(){
-    input = creatureInput.ariaValueMax.trim();
+    input = creatureInput.value.trim();
 
     if(input === ""){
         message.textContent = "Please enter a creature before saving.";
